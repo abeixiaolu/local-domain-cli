@@ -1,0 +1,15 @@
+{
+  "name": "local-domain-cli",
+  "version": "0.1.0",
+  "description": "Map local domains like nexus.localhost to local upstreams like localhost:5173.",
+  "type": "module",
+  "bin": {
+    "local-domain": "./src/cli.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
